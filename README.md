@@ -4,6 +4,17 @@ A sanitized, reusable baseline for documenting and hardening **school-owned, sha
 
 It comes from a real review of a small K-8 school's Mosyle tenant. All school names, network addresses, hostnames, device serials, people and secrets have been removed or replaced with placeholders.
 
+## Choose a task
+
+| Task | Guide | What to record privately |
+|---|---|---|
+| Prepare, reassign or retire an iPad | [Device lifecycle](checklists/lifecycle.md) | Assignment, test results and custody |
+| Review an existing fleet | [Audit checklist](checklists/audit-checklist.md) and [worked assessment](docs/assessment.md) | Coverage, exceptions and owner |
+| Investigate a failed deployment | [Troubleshooting](docs/troubleshooting.md) | Last check-in, assignment and device behavior |
+| Plan Apple service renewals | [Renewal register](checklists/renewals.md) | Owner, expiry and successful service check |
+
+For network-side checks, compare the device's actual network with the [UniFi example](https://github.com/jacobe-us/k12-unifi-network-reference/blob/main/example-school/03-wifi.md).
+
 ## What's here
 
 | Path | Purpose |
