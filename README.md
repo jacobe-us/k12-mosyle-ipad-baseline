@@ -53,3 +53,9 @@ Wi-Fi passwords, Apple School/Business Manager tokens, APNs certificates, Apps a
 ## License
 
 MIT
+
+## Why I check the cart roster first
+
+A teacher says six iPads on a cart can still open an app. I’d start by comparing the cart roster with the devices that actually got the restriction. A device that hasn’t checked in needs a separate follow-up.
+
+[Try the sample checks](examples/README.md) with `python tools/check_example.py`. The data is fictional.

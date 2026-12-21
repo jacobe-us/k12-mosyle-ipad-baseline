@@ -1,0 +1,157 @@
+{
+  "as_of": "2026-09-15",
+  "stale_after_days": 7,
+  "counts": {
+    "restricted": 18,
+    "gap": 4,
+    "unknown": 2
+  },
+  "devices": [
+    [
+      "ipad-1",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-2",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-3",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-4",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-5",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-6",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-7",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-8",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-9",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-10",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-11",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-12",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-13",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-14",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-15",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-16",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-17",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-18",
+      "restricted",
+      "2026-09-14"
+    ],
+    [
+      "ipad-19",
+      "gap",
+      "2026-09-14"
+    ],
+    [
+      "ipad-20",
+      "gap",
+      "2026-09-14"
+    ],
+    [
+      "ipad-21",
+      "gap",
+      "2026-09-14"
+    ],
+    [
+      "ipad-22",
+      "gap",
+      "2026-09-14"
+    ],
+    [
+      "ipad-23",
+      "unknown",
+      "2026-08-20"
+    ],
+    [
+      "ipad-24",
+      "unknown",
+      null
+    ]
+  ],
+  "restriction_reported": {
+    "ipad-1": true,
+    "ipad-2": true,
+    "ipad-3": true,
+    "ipad-4": true,
+    "ipad-5": true,
+    "ipad-6": true,
+    "ipad-7": true,
+    "ipad-8": true,
+    "ipad-9": true,
+    "ipad-10": true,
+    "ipad-11": true,
+    "ipad-12": true,
+    "ipad-13": true,
+    "ipad-14": true,
+    "ipad-15": true,
+    "ipad-16": true,
+    "ipad-17": true,
+    "ipad-18": true,
+    "ipad-19": false,
+    "ipad-20": false,
+    "ipad-21": false,
+    "ipad-22": false,
+    "ipad-23": null,
+    "ipad-24": null
+  }
+}

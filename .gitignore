@@ -5,3 +5,13 @@
 *token*
 *.vpptoken
 .DS_Store
+
+# Local records and exports
+private/
+exports/
+*.zip
+*.csv
+*.plist
+*.cer
+*.xlsx
+__pycache__/
