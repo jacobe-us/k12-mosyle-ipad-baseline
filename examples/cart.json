@@ -1,4 +1,6 @@
 {
+  "as_of": "2026-09-15",
+  "stale_after_days": 7,
   "counts": {
     "restricted": 18,
     "gap": 4,
@@ -7,99 +9,149 @@
   "devices": [
     [
       "ipad-1",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-2",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-3",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-4",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-5",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-6",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-7",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-8",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-9",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-10",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-11",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-12",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-13",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-14",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-15",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-16",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-17",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-18",
-      "restricted"
+      "restricted",
+      "2026-09-14"
     ],
     [
       "ipad-19",
-      "gap"
+      "gap",
+      "2026-09-14"
     ],
     [
       "ipad-20",
-      "gap"
+      "gap",
+      "2026-09-14"
     ],
     [
       "ipad-21",
-      "gap"
+      "gap",
+      "2026-09-14"
     ],
     [
       "ipad-22",
-      "gap"
+      "gap",
+      "2026-09-14"
     ],
     [
       "ipad-23",
-      "unknown"
+      "unknown",
+      "2026-08-20"
     ],
     [
       "ipad-24",
-      "unknown"
+      "unknown",
+      null
     ]
-  ]
+  ],
+  "restriction_reported": {
+    "ipad-1": true,
+    "ipad-2": true,
+    "ipad-3": true,
+    "ipad-4": true,
+    "ipad-5": true,
+    "ipad-6": true,
+    "ipad-7": true,
+    "ipad-8": true,
+    "ipad-9": true,
+    "ipad-10": true,
+    "ipad-11": true,
+    "ipad-12": true,
+    "ipad-13": true,
+    "ipad-14": true,
+    "ipad-15": true,
+    "ipad-16": true,
+    "ipad-17": true,
+    "ipad-18": true,
+    "ipad-19": false,
+    "ipad-20": false,
+    "ipad-21": false,
+    "ipad-22": false,
+    "ipad-23": null,
+    "ipad-24": null
+  }
 }
